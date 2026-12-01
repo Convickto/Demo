@@ -1,0 +1,1592 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Delícias da Mah — Confeitaria em Jardim São Bernardo, São Paulo</title>
+<meta name="description" content="Confeitaria artesanal em Jardim São Bernardo, São Paulo. Bolos, salgados, doces e pães feitos na casa. 5,0 estrelas no Google. Encomendas e retirada pelo WhatsApp." />
+<meta name="theme-color" content="#FDF8F4" />
+<link rel="canonical" href="https://deliciasdamah.com.br/" />
+
+<!-- Open Graph -->
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta property="og:title" content="Delícias da Mah — Confeitaria em Jardim São Bernardo, São Paulo" />
+<meta property="og:description" content="Bolos, salgados, doces e pães artesanais. Vitrine do dia e encomendas personalizadas pelo WhatsApp." />
+<meta property="og:url" content="https://deliciasdamah.com.br/" />
+<meta property="og:image" content="https://lh3.googleusercontent.com/grass-cs/AABkmLcTQwheCTmQikoW0HR9uk4R84yOKPPPoDO61BveZAhhPeIPBwDqmjcOlaWLz2O15Fx34AksbaXCCWAxW8Y7Y0bliINUlpuTn0382Ui_TqP6KDkWJT77Lit8JxTe1KOpKU2b0na9=s4800-w1200" />
+
+<!-- Tipografia: Fraunces (display) · Plus Jakarta Sans (corpo) · JetBrains Mono (dados) -->
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;1,9..144,400&family=Plus+Jakarta+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+<!-- JSON-LD: SEO local -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": ["Bakery", "LocalBusiness"],
+  "name": "Delícias da Mah",
+  "description": "Delícias da Mah atua em Confeitaria na região de Jardim São Bernardo, São Paulo, com média 5.0 estrelas em 3 avaliações verificadas no Google.",
+  "telephone": "(11) 97015-2696",
+  "url": "https://deliciasdamah.com.br/",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "R. Marcantônio Cesti, 448 - Jardim São Bernardo, São Paulo - SP, 04844-320",
+    "addressLocality": "São Paulo",
+    "addressRegion": "SP",
+    "addressCountry": "BR"
+  },
+  "sameAs": [],
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": 5,
+    "reviewCount": 3
+  }
+}
+</script>
+
+<style>
+/* ============================================================
+   1. DESIGN TOKENS
+   ============================================================ */
+:root{
+  --brand-primary:#9F1239;
+  --brand-on-primary:#ffffff;
+  --brand-secondary:#431407;
+  --brand-bg:#FDF8F4;
+  --brand-surface:#FFFFFF;
+  --cocoa:#2C130C;
+  --warm:#F6EDE4;
+  --ink:#2A1710;
+  --muted:#6F5145;
+  --hairline:rgba(67,20,7,.12);
+  --hairline-strong:rgba(67,20,7,.22);
+
+  --radius-photo:18px;
+  --radius-thumb:14px;
+  --radius-btn:10px;
+
+  --shell:1180px;
+
+  --font-display:'Fraunces',Georgia,serif;
+  --font-body:'Plus Jakarta Sans',system-ui,sans-serif;
+  --font-mono:'JetBrains Mono',ui-monospace,monospace;
+}
+
+/* ============================================================
+   2. RESET / BASE
+   ============================================================ */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:96px}
+body{
+  margin:0;
+  background:var(--brand-bg);
+  color:var(--ink);
+  font-family:var(--font-body);
+  font-size:16px;
+  line-height:1.65;
+  -webkit-font-smoothing:antialiased;
+  text-rendering:optimizeLegibility;
+  overflow-x:hidden;
+}
+h1,h2,h3,h4{
+  font-family:var(--font-display);
+  font-optical-sizing:auto;
+  color:var(--brand-secondary);
+  letter-spacing:-.015em;
+  text-wrap:balance;
+  margin:0;
+  font-weight:600;
+}
+p{margin:0}
+img{display:block;max-width:100%}
+a{color:inherit}
+[hidden]{display:none !important}
+:focus-visible{outline:2px solid var(--brand-primary);outline-offset:3px;border-radius:6px}
+
+.shell{width:min(calc(100% - 40px),var(--shell));margin-inline:auto}
+@media (max-width:640px){.shell{width:min(calc(100% - 32px),var(--shell))}}
+
+.eyebrow{
+  font-family:var(--font-mono);
+  font-size:11px;
+  letter-spacing:.2em;
+  text-transform:uppercase;
+  color:var(--brand-primary);
+  margin:0 0 12px;
+  font-weight:500;
+}
+
+.section{padding:clamp(52px,7vw,96px) 0}
+.section--tight{padding:clamp(40px,5vw,72px) 0}
+
+.sec-head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:32px;
+  padding-bottom:20px;
+  border-bottom:1px solid var(--hairline);
+  margin-bottom:8px;
+}
+.sec-head h2{font-size:clamp(1.7rem,2.8vw,2.5rem);line-height:1.12}
+.sec-head__note{
+  max-width:34ch;
+  font-size:13.5px;
+  color:var(--muted);
+  text-align:right;
+  line-height:1.55;
+}
+@media (max-width:820px){
+  .sec-head{flex-direction:column;align-items:flex-start;gap:14px}
+  .sec-head__note{text-align:left;max-width:48ch}
+}
+
+/* ============================================================
+   3. BOTÕES
+   ============================================================ */
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:9px;
+  min-height:44px;
+  padding:0 20px;
+  border-radius:var(--radius-btn);
+  font-family:var(--font-body);
+  font-weight:600;
+  font-size:14.5px;
+  line-height:1;
+  text-decoration:none;
+  border:1px solid transparent;
+  cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .18s ease;
+  white-space:nowrap;
+}
+.btn--primary{background:var(--brand-primary);color:var(--brand-on-primary)}
+.btn--primary:hover{background:#86102F}
+.btn--primary:active{transform:translateY(1px)}
+.btn--ghost{border-color:var(--hairline-strong);color:var(--brand-secondary);background:transparent}
+.btn--ghost:hover{background:var(--brand-surface);border-color:var(--brand-secondary)}
+.btn--block{width:100%}
+.btn__arrow{transition:transform .18s ease}
+.btn:hover .btn__arrow{transform:translateX(3px)}
+
+/* ============================================================
+   4. TOP BAR — 3 zonas, 1 linha
+   ============================================================ */
+.topbar{
+  position:sticky;
+  top:0;
+  z-index:60;
+  background:rgba(253,248,244,.94);
+  backdrop-filter:saturate(160%) blur(12px);
+  -webkit-backdrop-filter:saturate(160%) blur(12px);
+  border-bottom:1px solid var(--hairline);
+}
+.topbar__inner{
+  display:flex;
+  align-items:center;
+  gap:clamp(16px,3vw,36px);
+  min-height:74px;
+}
+.brand{
+  display:inline-flex;
+  align-items:center;
+  gap:11px;
+  text-decoration:none;
+  flex:0 0 auto;
+}
+.brand__mark{
+  width:38px;height:38px;
+  display:grid;place-items:center;
+  border-radius:12px;
+  border:1px solid var(--hairline-strong);
+  background:var(--brand-surface);
+  font-family:var(--font-display);
+  font-weight:600;
+  font-size:14px;
+  letter-spacing:.02em;
+  color:var(--brand-primary);
+  flex:0 0 auto;
+}
+.brand__name{
+  font-family:var(--font-display);
+  font-size:19px;
+  font-weight:600;
+  color:var(--brand-secondary);
+  white-space:nowrap;
+  letter-spacing:-.01em;
+}
+.topnav{display:flex;align-items:center;gap:clamp(14px,2.2vw,28px)}
+.topnav a{
+  font-size:14px;
+  font-weight:500;
+  color:var(--muted);
+  text-decoration:none;
+  white-space:nowrap;
+  padding:6px 0;
+  border-bottom:1px solid transparent;
+  transition:color .18s ease,border-color .18s ease;
+}
+.topnav a:hover{color:var(--brand-primary);border-bottom-color:var(--brand-primary)}
+.topbar__cta{margin-left:auto;flex:0 0 auto}
+
+@media (max-width:980px){
+  .topbar__inner{flex-wrap:wrap;min-height:0;padding:12px 0 0;gap:12px 16px}
+  .topnav{
+    order:3;
+    width:100%;
+    overflow-x:auto;
+    gap:22px;
+    padding:10px 0 12px;
+    border-top:1px solid var(--hairline);
+    scrollbar-width:none;
+  }
+  .topnav::-webkit-scrollbar{display:none}
+  .topnav a{padding:4px 0}
+}
+@media (max-width:430px){
+  .brand__name{font-size:16px}
+  .brand__mark{width:34px;height:34px;font-size:13px}
+  .topbar__cta .btn{padding:0 13px;font-size:13px}
+}
+
+/* ============================================================
+   5. HERO VITRINE (60/40 assimétrico)
+   ============================================================ */
+.hero{padding:clamp(38px,5.5vw,76px) 0 clamp(46px,6vw,88px)}
+.hero__grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:clamp(32px,4.5vw,64px);
+  align-items:center;
+}
+.hero__title{
+  font-size:clamp(2.2rem,4.2vw,3.85rem);
+  line-height:1.04;
+  letter-spacing:-.025em;
+  margin:0 0 22px;
+}
+.hero__title-sub{
+  display:block;
+  font-size:.42em;
+  line-height:1.3;
+  font-weight:400;
+  letter-spacing:-.005em;
+  color:var(--muted);
+  margin-top:14px;
+  max-width:26ch;
+  text-wrap:pretty;
+}
+.hero__lede{
+  max-width:62ch;
+  color:var(--muted);
+  font-size:15.5px;
+  line-height:1.72;
+  margin:0 0 26px;
+}
+.hero__lede strong{color:var(--brand-secondary);font-weight:600}
+
+.rating{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  padding:14px 0 0;
+  border-top:1px dashed var(--hairline);
+  margin-bottom:28px;
+  font-size:13.5px;
+  color:var(--muted);
+}
+.rating__score{
+  font-family:var(--font-mono);
+  font-variant-numeric:tabular-nums;
+  font-size:15px;
+  font-weight:500;
+  color:var(--brand-secondary);
+}
+.rating__stars{display:inline-flex;gap:2px}
+.rating__stars svg{width:14px;height:14px;fill:var(--brand-primary)}
+.rating__sep{color:var(--hairline-strong)}
+
+.hero__actions{display:flex;flex-wrap:wrap;gap:12px}
+
+.hero__figure{position:relative}
+.hero__frame{
+  position:relative;
+  aspect-ratio:4/5;
+  border-radius:var(--radius-photo);
+  overflow:hidden;
+  border:1px solid var(--hairline);
+  background:linear-gradient(150deg,#F7EDE3,#E7D3C2);
+}
+.hero__frame img{
+  position:relative;
+  z-index:1;
+  width:100%;height:100%;
+  object-fit:cover;
+}
+.hero__tag{
+  position:absolute;
+  z-index:2;
+  left:16px;bottom:16px;
+  background:rgba(255,255,255,.96);
+  backdrop-filter:blur(6px);
+  border:1px solid var(--hairline);
+  border-radius:12px;
+  padding:11px 16px 12px;
+  display:flex;
+  flex-direction:column;
+  gap:2px;
+  max-width:calc(100% - 32px);
+}
+.hero__tag-label{
+  font-family:var(--font-mono);
+  font-size:9.5px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--brand-primary);
+  font-weight:500;
+}
+.hero__tag-name{
+  font-family:var(--font-display);
+  font-size:15.5px;
+  font-weight:600;
+  color:var(--brand-secondary);
+  line-height:1.25;
+}
+
+/* Placeholder elegante para imagens bloqueadas */
+.ph{
+  position:absolute;
+  inset:0;
+  z-index:0;
+  display:grid;
+  place-items:center;
+  padding:14px;
+  text-align:center;
+  font-family:var(--font-display);
+  font-size:13px;
+  letter-spacing:.02em;
+  color:#A5714F;
+  background:linear-gradient(145deg,#F9F0E7 0%,#EFDFD1 55%,#E5D0BE 100%);
+}
+img.is-dead{display:none !important}
+
+@media (max-width:900px){
+  .hero__grid{grid-template-columns:1fr;gap:38px}
+  .hero__figure{order:2;max-width:460px;width:100%}
+  .hero__title-sub{max-width:32ch}
+  .hero__title{font-size:clamp(2rem,7.4vw,2.9rem)}
+}
+
+/* ============================================================
+   6. CARDÁPIO EDITORIAL
+   ============================================================ */
+.tabs{
+  display:flex;
+  flex-wrap:wrap;
+  gap:0 clamp(18px,2.6vw,34px);
+  margin:6px 0 0;
+  border-bottom:1px solid var(--hairline);
+}
+.tab{
+  appearance:none;
+  background:none;
+  border:0;
+  border-bottom:2px solid transparent;
+  margin-bottom:-1px;
+  padding:16px 0 14px;
+  min-height:44px;
+  font-family:var(--font-body);
+  font-size:14px;
+  font-weight:500;
+  color:var(--muted);
+  cursor:pointer;
+  transition:color .18s ease,border-color .18s ease;
+  white-space:nowrap;
+}
+.tab:hover{color:var(--brand-secondary)}
+.tab[aria-selected="true"]{
+  color:var(--brand-primary);
+  border-bottom-color:var(--brand-primary);
+  font-weight:600;
+}
+
+.menu__grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  column-gap:clamp(28px,4vw,56px);
+  margin-top:6px;
+}
+.menu-item{
+  display:grid;
+  grid-template-columns:72px 1fr;
+  gap:16px;
+  align-items:start;
+  padding:22px 0;
+  border-bottom:1px dashed var(--hairline);
+  animation:fadeUp .32s ease both;
+}
+@keyframes fadeUp{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
+
+.menu-item__thumb{
+  position:relative;
+  width:72px;height:72px;
+  border-radius:var(--radius-thumb);
+  overflow:hidden;
+  border:1px solid var(--hairline);
+  background:linear-gradient(145deg,#F7EDE3,#E7D3C2);
+  flex:0 0 auto;
+}
+.menu-item__thumb img{
+  position:relative;z-index:1;
+  width:100%;height:100%;object-fit:cover;
+}
+.menu-item__thumb .ph{font-size:11px;padding:4px}
+
+.menu-item__name{
+  font-family:var(--font-display);
+  font-size:17px;
+  font-weight:600;
+  line-height:1.3;
+  color:var(--brand-secondary);
+  margin:0 0 5px;
+  letter-spacing:-.01em;
+}
+.menu-item__desc{
+  font-size:13.5px;
+  line-height:1.6;
+  color:var(--muted);
+  margin:0 0 8px;
+  max-width:44ch;
+}
+.menu-item__cta{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  min-height:32px;
+  font-size:13px;
+  font-weight:600;
+  color:var(--brand-primary);
+  text-decoration:none;
+  border-bottom:1px solid transparent;
+  transition:border-color .18s ease,gap .18s ease;
+}
+.menu-item__cta:hover{border-bottom-color:var(--brand-primary);gap:10px}
+
+@media (max-width:820px){
+  .menu__grid{grid-template-columns:1fr}
+  .menu-item:first-child{padding-top:18px}
+}
+
+/* ============================================================
+   7. MONTADOR DE ENCOMENDA
+   ============================================================ */
+.builder{
+  background:var(--warm);
+  border-top:1px solid var(--hairline);
+  border-bottom:1px solid var(--hairline);
+}
+.builder__grid{
+  display:grid;
+  grid-template-columns:1.08fr .92fr;
+  gap:clamp(28px,4vw,56px);
+  align-items:start;
+}
+.builder__intro{margin-bottom:30px;max-width:52ch}
+.builder__intro h2{font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.14;margin-bottom:12px}
+.builder__intro p{font-size:14.5px;color:var(--muted);line-height:1.68}
+
+.field{border:0;padding:0;margin:0 0 26px}
+.field__legend{
+  display:block;
+  font-family:var(--font-body);
+  font-size:11px;
+  font-weight:600;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:11px;
+  padding:0;
+}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{
+  min-height:44px;
+  padding:0 17px;
+  border-radius:var(--radius-btn);
+  border:1px solid var(--hairline-strong);
+  background:var(--brand-surface);
+  color:var(--brand-secondary);
+  font-family:var(--font-body);
+  font-size:13.5px;
+  font-weight:500;
+  cursor:pointer;
+  transition:background .18s ease,color .18s ease,border-color .18s ease,transform .12s ease;
+  white-space:nowrap;
+}
+.opt:hover{border-color:var(--brand-secondary)}
+.opt:active{transform:translateY(1px)}
+.opt[aria-pressed="true"]{
+  background:var(--brand-secondary);
+  border-color:var(--brand-secondary);
+  color:#FDF8F4;
+  font-weight:600;
+}
+
+.summary{
+  position:sticky;
+  top:104px;
+  background:var(--brand-surface);
+  border:1px solid var(--hairline);
+  border-radius:var(--radius-photo);
+  padding:clamp(20px,2.4vw,28px);
+}
+.summary__title{
+  font-size:1.3rem;
+  line-height:1.2;
+  margin-bottom:4px;
+}
+.summary__hint{
+  font-family:var(--font-mono);
+  font-size:10.5px;
+  letter-spacing:.12em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:16px;
+}
+.summary dl{margin:0 0 18px}
+.sum__row{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:18px;
+  padding:11px 0;
+  border-bottom:1px dashed var(--hairline);
+}
+.sum__row:first-of-type{padding-top:0}
+.sum__row dt{
+  font-size:12.5px;
+  color:var(--muted);
+  flex:0 0 auto;
+}
+.sum__row dd{
+  margin:0;
+  font-family:var(--font-mono);
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+  color:var(--brand-secondary);
+  text-align:right;
+  line-height:1.45;
+}
+.preview-label{
+  font-family:var(--font-mono);
+  font-size:10px;
+  letter-spacing:.16em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:8px;
+}
+.preview{
+  white-space:pre-line;
+  font-family:var(--font-mono);
+  font-size:11.5px;
+  line-height:1.75;
+  color:#3B241B;
+  background:var(--brand-bg);
+  border:1px dashed var(--hairline-strong);
+  border-radius:10px;
+  padding:14px;
+  margin:0 0 18px;
+  max-height:190px;
+  overflow:auto;
+}
+.summary__note{
+  font-size:11.5px;
+  line-height:1.55;
+  color:var(--muted);
+  margin-top:12px;
+  text-align:center;
+}
+
+@media (max-width:900px){
+  .builder__grid{grid-template-columns:1fr}
+  .summary{position:static}
+}
+
+/* ============================================================
+   8. MOSAICO FOTOGRÁFICO
+   ============================================================ */
+.mosaic__grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  grid-auto-rows:clamp(140px,15vw,196px);
+  gap:14px;
+}
+.mosaic__item{
+  position:relative;
+  margin:0;
+  overflow:hidden;
+  border-radius:var(--radius-thumb);
+  border:1px solid var(--hairline);
+  background:linear-gradient(145deg,#F7EDE3,#E7D3C2);
+}
+.mosaic__item--main{
+  grid-column:span 2;
+  grid-row:span 2;
+  border-radius:var(--radius-photo);
+}
+.mosaic__item img{
+  position:relative;z-index:1;
+  width:100%;height:100%;
+  object-fit:cover;
+  transition:transform .6s cubic-bezier(.2,.7,.3,1);
+}
+.mosaic__item:hover img{transform:scale(1.035)}
+.mosaic__cap{
+  position:absolute;
+  z-index:2;
+  inset:auto 0 0 0;
+  padding:26px 14px 12px;
+  font-size:12px;
+  font-weight:500;
+  color:#FFF6EE;
+  background:linear-gradient(to top,rgba(28,10,5,.78),rgba(28,10,5,0));
+  opacity:0;
+  transform:translateY(6px);
+  transition:opacity .28s ease,transform .28s ease;
+  pointer-events:none;
+}
+.mosaic__item:hover .mosaic__cap,
+.mosaic__item:focus-within .mosaic__cap{opacity:1;transform:none}
+@media (hover:none){.mosaic__cap{opacity:1;transform:none}}
+
+@media (max-width:760px){
+  .mosaic__grid{grid-template-columns:repeat(2,1fr);grid-auto-rows:132px}
+  .mosaic__item--main{grid-column:span 2;grid-row:span 1}
+}
+
+/* ============================================================
+   9. FAIXA CACAU — DEPOIMENTOS
+   ============================================================ */
+.cocoa{
+  background:var(--cocoa);
+  color:#F7E9DF;
+  padding:clamp(52px,7vw,88px) 0;
+}
+.cocoa .eyebrow{color:#E8A8A0}
+.cocoa h2{color:#FFF6EE;font-size:clamp(1.7rem,2.9vw,2.5rem);line-height:1.14}
+.cocoa__head{
+  display:flex;
+  align-items:flex-end;
+  justify-content:space-between;
+  gap:28px;
+  padding-bottom:22px;
+  border-bottom:1px solid rgba(247,233,223,.18);
+  margin-bottom:40px;
+  flex-wrap:wrap;
+}
+.cocoa__meta{
+  font-family:var(--font-mono);
+  font-size:12px;
+  font-variant-numeric:tabular-nums;
+  letter-spacing:.06em;
+  color:rgba(247,233,223,.72);
+}
+.cocoa__grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:clamp(28px,4vw,60px);
+}
+.quote{position:relative;padding-top:34px}
+.quote::before{
+  content:'\201C';
+  position:absolute;
+  top:-18px;left:-6px;
+  font-family:var(--font-display);
+  font-size:78px;
+  line-height:1;
+  color:rgba(232,168,160,.34);
+  font-weight:700;
+}
+.quote blockquote{
+  margin:0 0 18px;
+  font-family:var(--font-display);
+  font-size:clamp(1.02rem,1.5vw,1.2rem);
+  line-height:1.6;
+  font-weight:400;
+  color:#FFF6EE;
+  letter-spacing:-.005em;
+  white-space:pre-line;
+}
+.quote figcaption{
+  display:flex;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  font-size:13px;
+  color:rgba(247,233,223,.75);
+}
+.quote__name{font-family:var(--font-display);font-size:14.5px;font-weight:600;color:#FFF6EE}
+.quote__stars{display:inline-flex;gap:2px}
+.quote__stars svg{width:12px;height:12px;fill:#E8A8A0}
+.quote__when{font-family:var(--font-mono);font-size:11px;letter-spacing:.04em}
+@media (max-width:820px){
+  .cocoa__grid{grid-template-columns:1fr;gap:36px}
+}
+
+/* ============================================================
+   10. RETIRADA & HORÁRIOS
+   ============================================================ */
+.retirada__grid{
+  display:grid;
+  grid-template-columns:.92fr 1.08fr;
+  gap:clamp(28px,4vw,56px);
+  align-items:start;
+}
+.retirada h2{font-size:clamp(1.7rem,2.8vw,2.4rem);line-height:1.14;margin-bottom:14px}
+.retirada__lede{font-size:14.5px;color:var(--muted);line-height:1.7;max-width:46ch;margin-bottom:26px}
+
+.info-block{
+  border-top:1px solid var(--hairline);
+  padding:18px 0;
+}
+.info-block__label{
+  font-family:var(--font-mono);
+  font-size:10.5px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--brand-primary);
+  margin-bottom:6px;
+}
+.info-block__value{
+  font-size:15px;
+  line-height:1.6;
+  color:var(--brand-secondary);
+  font-weight:500;
+}
+.info-block__value--mono{
+  font-family:var(--font-mono);
+  font-variant-numeric:tabular-nums;
+  font-size:14.5px;
+  letter-spacing:.01em;
+}
+.info-block a{color:var(--brand-secondary);text-decoration:none;border-bottom:1px solid var(--hairline-strong)}
+.info-block a:hover{color:var(--brand-primary);border-bottom-color:var(--brand-primary)}
+.info-block__note{font-size:13px;color:var(--muted);line-height:1.6;margin-top:8px;max-width:44ch}
+
+.map{
+  border-radius:var(--radius-photo);
+  overflow:hidden;
+  border:1px solid var(--hairline);
+  background:var(--warm);
+  aspect-ratio:4/3;
+  position:relative;
+}
+.map iframe{width:100%;height:100%;border:0;display:block;filter:saturate(.92)}
+.map__link{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  margin-top:14px;
+  font-size:13.5px;
+  font-weight:600;
+  color:var(--brand-primary);
+  text-decoration:none;
+  border-bottom:1px solid transparent;
+  min-height:32px;
+}
+.map__link:hover{border-bottom-color:var(--brand-primary)}
+@media (max-width:900px){
+  .retirada__grid{grid-template-columns:1fr}
+  .map{aspect-ratio:4/3;order:2}
+}
+
+/* ============================================================
+   11. FOOTER
+   ============================================================ */
+.site-footer{
+  border-top:1px solid var(--hairline);
+  background:var(--brand-surface);
+  padding:clamp(38px,5vw,60px) 0 30px;
+}
+.footer__grid{
+  display:grid;
+  grid-template-columns:1.4fr .8fr .8fr;
+  gap:clamp(24px,4vw,56px);
+  padding-bottom:30px;
+  border-bottom:1px solid var(--hairline);
+}
+.footer__tagline{
+  font-size:13.5px;
+  color:var(--muted);
+  line-height:1.7;
+  max-width:38ch;
+  margin-top:14px;
+}
+.footer__title{
+  font-family:var(--font-mono);
+  font-size:10.5px;
+  letter-spacing:.18em;
+  text-transform:uppercase;
+  color:var(--muted);
+  margin-bottom:12px;
+}
+.footer__list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.footer__list a{
+  font-size:13.5px;
+  color:var(--brand-secondary);
+  text-decoration:none;
+  min-height:28px;
+  display:inline-flex;
+  align-items:center;
+}
+.footer__list a:hover{color:var(--brand-primary)}
+.footer__bottom{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  flex-wrap:wrap;
+  padding-top:22px;
+  font-size:12px;
+  color:var(--muted);
+}
+.footer__mono{font-family:var(--font-mono);font-size:11.5px;letter-spacing:.03em}
+@media (max-width:760px){
+  .footer__grid{grid-template-columns:1fr 1fr}
+  .footer__grid > div:first-child{grid-column:1 / -1}
+}
+
+/* ============================================================
+   12. ACESSIBILIDADE / MOVIMENTO REDUZIDO
+   ============================================================ */
+.sr-only{
+  position:absolute;width:1px;height:1px;padding:0;margin:-1px;
+  overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0;
+}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{
+    animation-duration:.001ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.001ms !important;
+  }
+  .mosaic__item:hover img{transform:none}
+}
+</style>
+</head>
+
+<body id="top">
+
+<!-- ============================================================
+     DOBRA 1 — TOP BAR PATISSERIE (3 zonas · 1 linha)
+     ============================================================ -->
+<header class="topbar">
+  <div class="shell topbar__inner">
+    <a class="brand" href="#top" aria-label="Delícias da Mah — início">
+      <span class="brand__mark" aria-hidden="true">DM</span>
+      <span class="brand__name">Delícias da Mah</span>
+    </a>
+
+    <nav class="topnav" aria-label="Navegação principal">
+      <a href="#vitrine">Vitrine</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#encomendas">Encomendas</a>
+      <a href="#horarios">Horários</a>
+    </nav>
+
+    <a class="btn btn--primary topbar__cta"
+       href="https://wa.me/5511970152696"
+       target="_blank" rel="noopener noreferrer">
+      Falar no WhatsApp
+    </a>
+  </div>
+</header>
+
+<main>
+
+  <!-- ============================================================
+       DOBRA 2 — HERO VITRINE SENSORIAL (60/40)
+       ============================================================ -->
+  <section class="hero" id="vitrine">
+    <div class="shell hero__grid">
+
+      <div class="hero__copy">
+        <p class="eyebrow">Jardim São Bernardo · São Paulo, SP</p>
+
+        <h1 class="hero__title">
+          Delícias da Mah
+          <span class="hero__title-sub">— Referência em Confeitaria em Jardim São Bernardo, São Paulo</span>
+        </h1>
+
+        <p class="hero__lede">
+          Delícias da Mah atua em <strong>Confeitaria</strong> na região de Jardim São Bernardo, São Paulo,
+          com média <strong>5.0 estrelas</strong> em 3 avaliações verificadas no Google. Bolos, salgados,
+          doces e pães feitos em pequenas fornadas, com atendimento personalizado e agendamento rápido
+          pelo WhatsApp.
+        </p>
+
+        <div class="rating" aria-label="Nota 5,0 de 5 em 3 avaliações no Google">
+          <span class="rating__score">5,0</span>
+          <span class="rating__stars" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+            <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+          </span>
+          <span class="rating__sep" aria-hidden="true">·</span>
+          <span>3 avaliações verificadas no Google</span>
+        </div>
+
+        <div class="hero__actions">
+          <a class="btn btn--primary"
+             href="https://wa.me/5511970152696"
+             target="_blank" rel="noopener noreferrer">
+            Falar no WhatsApp
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+          <a class="btn btn--ghost" href="#cardapio">Ver o cardápio</a>
+        </div>
+      </div>
+
+      <figure class="hero__figure">
+        <div class="hero__frame">
+          <span class="ph" aria-hidden="true">Delícias da Mah</span>
+          <img
+            src="https://lh3.googleusercontent.com/grass-cs/AABkmLcTQwheCTmQikoW0HR9uk4R84yOKPPPoDO61BveZAhhPeIPBwDqmjcOlaWLz2O15Fx34AksbaXCCWAxW8Y7Y0bliINUlpuTn0382Ui_TqP6KDkWJT77Lit8JxTe1KOpKU2b0na9=s4800-w1200"
+            alt="Vitrine da Delícias da Mah: bolos e doces artesanais finalizados na casa"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            referrerpolicy="no-referrer"
+            onerror="this.classList.add('is-dead')" />
+          <div class="hero__tag">
+            <span class="hero__tag-label">Carro-chefe da casa</span>
+            <span class="hero__tag-name">Bolos caseiros de fornada</span>
+          </div>
+        </div>
+      </figure>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DOBRA 3 — CARDÁPIO EDITORIAL COM FILTRO
+       ============================================================ -->
+  <section class="section" id="cardapio" aria-labelledby="cardapio-title">
+    <div class="shell">
+
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">Cardápio da casa</p>
+          <h2 id="cardapio-title">O que sai do forno<br />e do balcão</h2>
+        </div>
+        <p class="sec-head__note">
+          Vitrine do dia e encomendas sob medida. Valores, sabores disponíveis e datas de retirada
+          são confirmados direto no WhatsApp — sem preço inventado no site.
+        </p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="Filtrar especialidades">
+        <button class="tab" role="tab" id="tab-todos" aria-selected="true" aria-controls="menu-lista" data-cat="todos">Todos</button>
+        <button class="tab" role="tab" id="tab-bolos" aria-selected="false" aria-controls="menu-lista" data-cat="bolos">Bolos</button>
+        <button class="tab" role="tab" id="tab-salgados" aria-selected="false" aria-controls="menu-lista" data-cat="salgados">Salgados</button>
+        <button class="tab" role="tab" id="tab-doces" aria-selected="false" aria-controls="menu-lista" data-cat="doces">Doces &amp; Sobremesas</button>
+        <button class="tab" role="tab" id="tab-paes" aria-selected="false" aria-controls="menu-lista" data-cat="paes">Pães</button>
+      </div>
+
+      <div class="menu__grid" id="menu-lista" role="tabpanel" aria-labelledby="tab-todos">
+
+        <!-- BOLOS -->
+        <article class="menu-item" data-cat="bolos">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Bolo</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfYewDTwpG9kKqM5M12iMvys4XayG_nxE91dG-He063oY6oklVEu9FRJcu2ipCKoWv7l0QUxnidmGYhS5Jjel0m_cHCiM-8otk0-f4QnBSMGMGhIKkoxHOm3Krz1iXggF1GCXBT=s4800-w1200"
+                 alt="Bolo de chocolate da Delícias da Mah com cobertura cremosa"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Bolo de chocolate</h3>
+            <p class="menu-item__desc">Massa fofa e úmida com cobertura cremosa, no dulçor equilibrado que a casa ficou conhecida.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Bolo de chocolate">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="bolos">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Bolo</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdsRoMRnT3fKqLE4lDvDhzHKosLuvbSbikGA0a8Nsixcu7T4AqHmyM_y4YSLRhSOvDc-qRzzJAO-IXW8MwM7hC1E6F8geDf5Df0PaZMkQes4LbGOiJkrd8o3pTsJLf6Y2jz9dM=s4800-w528"
+                 alt="Bolo de cenoura com brigadeiro da vitrine da Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Bolo de cenoura com brigadeiro</h3>
+            <p class="menu-item__desc">Clássico de confeitaria: massa macia de cenoura e brigadeiro de colher por cima.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Bolo de cenoura com brigadeiro">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="bolos">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Festa</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdnWVQtPpIbG5Vd8CfhItafk7xr3rp5lxKSt8b_3Q1ZxCYzRqW2YlZPYORZDijSJLLaSS5xK0diHKu4f0cABhH4OtphzaEe2Jl-Ib0VPG_ThIGN-sVareZXpOo_sjFkpm3H20gp=s4800-w1200"
+                 alt="Bolo de festa montado sob encomenda pela Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Bolo de festa sob encomenda</h3>
+            <p class="menu-item__desc">Montado para a sua data, com acabamento autoral e recheio escolhido por você.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Bolo de festa sob encomenda">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <!-- SALGADOS -->
+        <article class="menu-item" data-cat="salgados">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Salgado</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfDszvgIDdbT-ISoI-ynzcWNmW0wykRVf3b-Eo-2FlgqkU0kAfFawbPS37TrNBevkvp9hRUz5lUDgZih61sIlQDFanRyuz2JpEkB_1hkH_ss8Q5YtOjTPWukMFSbUTi6c3-19wbjw=s4800-w1200"
+                 alt="Salgados assados de frango servidos quentinhos pela Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Salgados de frango assados</h3>
+            <p class="menu-item__desc">Frango bem temperado, massa sequinha e servidos quentinhos — do jeito que a clientela descreve.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Salgados de frango assados">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="salgados">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Bandeja</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLeuS-XDsLExuuas0bbfgZ1s-DFE7Copj_fz6hQYfgHkN1nDQlv9xH4KGGLTTGXKayPlQ7c2dUH2XUHNrd81nNStioK47bSf3EHSUwwPIn8MAYT3YVFkrlM-_qWdyUrIvutfoC9U1A=s4800-w1200"
+                 alt="Bandeja de salgados variados para festa da Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Salgados variados para festa</h3>
+            <p class="menu-item__desc">Bandeja assada para receber convidados, com os sabores combinados junto com você.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Salgados variados para festa">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <!-- DOCES -->
+        <article class="menu-item" data-cat="doces">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Doce</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcTQwheCTmQikoW0HR9uk4R84yOKPPPoDO61BveZAhhPeIPBwDqmjcOlaWLz2O15Fx34AksbaXCCWAxW8Y7Y0bliINUlpuTn0382Ui_TqP6KDkWJT77Lit8JxTe1KOpKU2b0na9=s4800-w1200"
+                 alt="Doces artesanais de finalização delicada da Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Doces finos &amp; sobremesas</h3>
+            <p class="menu-item__desc">Doces artesanais de finalização delicada, ideais para compor mesas e lembranças.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Doces finos e sobremesas">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <article class="menu-item" data-cat="doces">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Presente</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfYewDTwpG9kKqM5M12iMvys4XayG_nxE91dG-He063oY6oklVEu9FRJcu2ipCKoWv7l0QUxnidmGYhS5Jjel0m_cHCiM-8otk0-f4QnBSMGMGhIKkoxHOm3Krz1iXggF1GCXBT=s4800-w1200"
+                 alt="Caixa presente com seleção de doces da Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Caixa presente com doces</h3>
+            <p class="menu-item__desc">Caixa montada com uma seleção de doces da casa para presentear em qualquer data.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Caixa presente com doces">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+        <!-- PÃES -->
+        <article class="menu-item" data-cat="paes">
+          <div class="menu-item__thumb">
+            <span class="ph" aria-hidden="true">Pães</span>
+            <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdnWVQtPpIbG5Vd8CfhItafk7xr3rp5lxKSt8b_3Q1ZxCYzRqW2YlZPYORZDijSJLLaSS5xK0diHKu4f0cABhH4OtphzaEe2Jl-Ib0VPG_ThIGN-sVareZXpOo_sjFkpm3H20gp=s4800-w1200"
+                 alt="Pães artesanais de produção caseira da Delícias da Mah"
+                 loading="lazy" decoding="async" referrerpolicy="no-referrer"
+                 onerror="this.classList.add('is-dead')" />
+          </div>
+          <div>
+            <h3 class="menu-item__name">Pães artesanais</h3>
+            <p class="menu-item__desc">Pães de produção caseira, feitos em pequenas fornadas ao longo da semana.</p>
+            <a class="menu-item__cta" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+               data-wa-item="Pães artesanais">Pedir este <span aria-hidden="true">→</span></a>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DOBRA 4 — MONTADOR RÁPIDO DE ENCOMENDA & CAIXA PRESENTE
+       ============================================================ -->
+  <section class="section builder" id="encomendas" aria-labelledby="encomendas-title">
+    <div class="shell">
+
+      <div class="builder__intro">
+        <p class="eyebrow">Encomendas &amp; eventos</p>
+        <h2 id="encomendas-title">Monte sua encomenda em três escolhas</h2>
+        <p>
+          Selecione o tipo de pedido, o porte aproximado e a preferência do cardápio.
+          O resumo ao lado vira uma mensagem pronta no WhatsApp — você revisa antes de enviar.
+        </p>
+      </div>
+
+      <div class="builder__grid">
+
+        <!-- COLUNA ESQUERDA: SELETORES -->
+        <form class="builder__form" aria-label="Montador de encomenda" onsubmit="return false;">
+
+          <fieldset class="field">
+            <legend class="field__legend">1 · Tipo de pedido</legend>
+            <div class="opts" role="group" aria-label="Tipo de pedido">
+              <button type="button" class="opt" data-group="tipo" data-value="Sobremesa pronta entrega" aria-pressed="true">Sobremesa pronta entrega</button>
+              <button type="button" class="opt" data-group="tipo" data-value="Bolo de festa" aria-pressed="false">Bolo de festa</button>
+              <button type="button" class="opt" data-group="tipo" data-value="Caixa para presente" aria-pressed="false">Caixa para presente</button>
+              <button type="button" class="opt" data-group="tipo" data-value="Mesa de doces" aria-pressed="false">Mesa de doces</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend class="field__legend">2 · Porte aproximado</legend>
+            <div class="opts" role="group" aria-label="Porte aproximado">
+              <button type="button" class="opt" data-group="porte" data-value="Individual" aria-pressed="true">Individual</button>
+              <button type="button" class="opt" data-group="porte" data-value="10 a 15 pessoas" aria-pressed="false">10 a 15 pessoas</button>
+              <button type="button" class="opt" data-group="porte" data-value="25 ou mais pessoas" aria-pressed="false">25 ou mais pessoas</button>
+            </div>
+          </fieldset>
+
+          <fieldset class="field">
+            <legend class="field__legend">3 · Preferência do cardápio</legend>
+            <div class="opts" role="group" aria-label="Preferência do cardápio">
+              <button type="button" class="opt" data-group="preferencia" data-value="Bolos caseiros" aria-pressed="true">Bolos caseiros</button>
+              <button type="button" class="opt" data-group="preferencia" data-value="Salgados assados" aria-pressed="false">Salgados assados</button>
+              <button type="button" class="opt" data-group="preferencia" data-value="Doces e sobremesas" aria-pressed="false">Doces e sobremesas</button>
+              <button type="button" class="opt" data-group="preferencia" data-value="Pães artesanais" aria-pressed="false">Pães artesanais</button>
+            </div>
+          </fieldset>
+
+        </form>
+
+        <!-- COLUNA DIREITA: RESUMO VIVO -->
+        <aside class="summary" aria-live="polite">
+          <h3 class="summary__title">Sua encomenda</h3>
+          <p class="summary__hint">Resumo em tempo real</p>
+
+          <dl>
+            <div class="sum__row">
+              <dt>Pedido</dt>
+              <dd id="sum-tipo">Sobremesa pronta entrega</dd>
+            </div>
+            <div class="sum__row">
+              <dt>Porte</dt>
+              <dd id="sum-porte">Individual</dd>
+            </div>
+            <div class="sum__row">
+              <dt>Preferência</dt>
+              <dd id="sum-pref">Bolos caseiros</dd>
+            </div>
+          </dl>
+
+          <p class="preview-label">Mensagem que será enviada</p>
+          <pre class="preview" id="wa-preview" aria-label="Prévia da mensagem para o WhatsApp"></pre>
+
+          <a class="btn btn--primary btn--block"
+             id="wa-enviar"
+             href="https://wa.me/5511970152696"
+             target="_blank" rel="noopener noreferrer">
+            Enviar no WhatsApp
+            <span class="btn__arrow" aria-hidden="true">→</span>
+          </a>
+
+          <p class="summary__note">
+            Abre o WhatsApp com a mensagem pronta. Você pode ajustar tudo antes de enviar.
+          </p>
+        </aside>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DOBRA 5 — MOSAICO FOTOGRÁFICO ASSIMÉTRICO
+       ============================================================ -->
+  <section class="section" aria-labelledby="galeria-title">
+    <div class="shell">
+
+      <div class="sec-head">
+        <div>
+          <p class="eyebrow">A casa por dentro</p>
+          <h2 id="galeria-title">Texturas, acabamentos e fornadas</h2>
+        </div>
+        <p class="sec-head__note">Registros reais do balcão e da produção — do acabamento do bolo ao pão saindo do forno.</p>
+      </div>
+
+      <div class="mosaic__grid" style="margin-top:26px">
+
+        <figure class="mosaic__item mosaic__item--main">
+          <span class="ph" aria-hidden="true">Delícias da Mah</span>
+          <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLcTQwheCTmQikoW0HR9uk4R84yOKPPPoDO61BveZAhhPeIPBwDqmjcOlaWLz2O15Fx34AksbaXCCWAxW8Y7Y0bliINUlpuTn0382Ui_TqP6KDkWJT77Lit8JxTe1KOpKU2b0na9=s4800-w1200"
+               alt="Foto principal da vitrine da Delícias da Mah"
+               loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.classList.add('is-dead')" />
+          <figcaption class="mosaic__cap">Vitrine do balcão · Jardim São Bernardo</figcaption>
+        </figure>
+
+        <figure class="mosaic__item">
+          <span class="ph" aria-hidden="true">Bolos</span>
+          <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdsRoMRnT3fKqLE4lDvDhzHKosLuvbSbikGA0a8Nsixcu7T4AqHmyM_y4YSLRhSOvDc-qRzzJAO-IXW8MwM7hC1E6F8geDf5Df0PaZMkQes4LbGOiJkrd8o3pTsJLf6Y2jz9dM=s4800-w528"
+               alt="Detalhe de bolo finalizado na Delícias da Mah"
+               loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.classList.add('is-dead')" />
+          <figcaption class="mosaic__cap">Acabamento do bolo</figcaption>
+        </figure>
+
+        <figure class="mosaic__item">
+          <span class="ph" aria-hidden="true">Doces</span>
+          <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfYewDTwpG9kKqM5M12iMvys4XayG_nxE91dG-He063oY6oklVEu9FRJcu2ipCKoWv7l0QUxnidmGYhS5Jjel0m_cHCiM-8otk0-f4QnBSMGMGhIKkoxHOm3Krz1iXggF1GCXBT=s4800-w1200"
+               alt="Doces artesanais da Delícias da Mah"
+               loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.classList.add('is-dead')" />
+          <figcaption class="mosaic__cap">Doces da casa</figcaption>
+        </figure>
+
+        <figure class="mosaic__item">
+          <span class="ph" aria-hidden="true">Salgados</span>
+          <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLdnWVQtPpIbG5Vd8CfhItafk7xr3rp5lxKSt8b_3Q1ZxCYzRqW2YlZPYORZDijSJLLaSS5xK0diHKu4f0cABhH4OtphzaEe2Jl-Ib0VPG_ThIGN-sVareZXpOo_sjFkpm3H20gp=s4800-w1200"
+               alt="Salgados assados da Delícias da Mah"
+               loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.classList.add('is-dead')" />
+          <figcaption class="mosaic__cap">Salgados quentinhos</figcaption>
+        </figure>
+
+        <figure class="mosaic__item">
+          <span class="ph" aria-hidden="true">Pães</span>
+          <img src="https://lh3.googleusercontent.com/grass-cs/AABkmLfDszvgIDdbT-ISoI-ynzcWNmW0wykRVf3b-Eo-2FlgqkU0kAfFawbPS37TrNBevkvp9hRUz5lUDgZih61sIlQDFanRyuz2JpEkB_1hkH_ss8Q5YtOjTPWukMFSbUTi6c3-19wbjw=s4800-w1200"
+               alt="Pães artesanais da Delícias da Mah"
+               loading="lazy" decoding="async" referrerpolicy="no-referrer"
+               onerror="this.classList.add('is-dead')" />
+          <figcaption class="mosaic__cap">Fornada de pães</figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DOBRA 6A — FAIXA CACAU DE AVALIAÇÕES
+       ============================================================ -->
+  <section class="cocoa" id="depoimentos" aria-labelledby="depoimentos-title">
+    <div class="shell">
+
+      <div class="cocoa__head">
+        <div>
+          <p class="eyebrow">Avaliações no Google</p>
+          <h2 id="depoimentos-title">Quem provou, voltou</h2>
+        </div>
+        <p class="cocoa__meta">5,0 · 3 avaliações verificadas</p>
+      </div>
+
+      <div class="cocoa__grid">
+
+        <figure class="quote">
+          <blockquote>É de outro mundo! Melhor bolo que já comi, não é tão doce, no ponto certo. Também os salgados são quentinhos, o frango é temperado, e é sequinho. 10/10</blockquote>
+          <figcaption>
+            <span class="quote__name">Sophia Moreira da Silva</span>
+            <span class="quote__stars" aria-label="5 de 5 estrelas">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="quote__when">· um ano atrás</span>
+          </figcaption>
+        </figure>
+
+        <figure class="quote">
+          <blockquote>Bolos, salgados, doces, pães, tudo maravilhoso ❤️
+
+Produtos de qualidade e super saborosos!
+
+Super recomendo.</blockquote>
+          <figcaption>
+            <span class="quote__name">Lilian Moreira</span>
+            <span class="quote__stars" aria-label="5 de 5 estrelas">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5l2.9 6.1 6.6.9-4.8 4.6 1.2 6.6L12 17.6 6.1 20.7l1.2-6.6L2.5 9.5l6.6-.9z"/></svg>
+            </span>
+            <span class="quote__when">· cinco anos atrás</span>
+          </figcaption>
+        </figure>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       DOBRA 6B — RETIRADA, MAPA & HORÁRIOS
+       ============================================================ -->
+  <section class="section retirada" id="horarios" aria-labelledby="horarios-title">
+    <div class="shell retirada__grid">
+
+      <div>
+        <p class="eyebrow">Retirada no balcão</p>
+        <h2 id="horarios-title">Onde buscar suas delícias</h2>
+        <p class="retirada__lede">
+          A retirada acontece no balcão da casa, em Jardim São Bernardo. Encomendas e horários são
+          combinados diretamente pelo WhatsApp oficial — assim você recebe a confirmação exata do dia e do horário.
+        </p>
+
+        <div class="info-block">
+          <p class="info-block__label">Endereço</p>
+          <p class="info-block__value">
+            R. Marcantônio Cesti, 448 — Jardim São Bernardo<br />
+            São Paulo — SP, 04844-320
+          </p>
+        </div>
+
+        <div class="info-block">
+          <p class="info-block__label">WhatsApp &amp; telefone</p>
+          <p class="info-block__value info-block__value--mono">
+            <a href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer">(11) 97015-2696</a>
+          </p>
+          <p class="info-block__note">Atendimento personalizado e agendamento rápido pelo WhatsApp.</p>
+        </div>
+
+        <div class="info-block">
+          <p class="info-block__label">Horário de funcionamento</p>
+          <p class="info-block__value">Consulte os horários atualizados diretamente pelo WhatsApp oficial.</p>
+          <p class="info-block__note">
+            Sextas, sábados e domingos têm maior procura por encomendas — vale pedir com antecedência.
+          </p>
+        </div>
+
+        <a class="btn btn--primary" href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer"
+           style="margin-top:8px">
+          Falar no WhatsApp
+          <span class="btn__arrow" aria-hidden="true">→</span>
+        </a>
+      </div>
+
+      <div>
+        <div class="map">
+          <iframe
+            title="Mapa da Delícias da Mah em Jardim São Bernardo, São Paulo"
+            src="https://www.google.com/maps?q=R.+Marcant%C3%B4nio+Cesti,+448+-+Jardim+S%C3%A3o+Bernardo,+S%C3%A3o+Paulo+-+SP,+04844-320&output=embed"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            allowfullscreen></iframe>
+        </div>
+        <a class="map__link"
+           href="https://www.google.com/maps/search/?api=1&query=Del%C3%ADcias+da+Mah%2C+R.+Marcant%C3%B4nio+Cesti%2C+448+-+Jardim+S%C3%A3o+Bernardo%2C+S%C3%A3o+Paulo+-+SP%2C+04844-320&query_place_id=ChIJrY06MYpPzpQR0XnM9DI99eQ"
+           target="_blank" rel="noopener noreferrer">
+          Abrir rota no Google Maps <span aria-hidden="true">→</span>
+        </a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<!-- ============================================================
+     FOOTER
+     ============================================================ -->
+<footer class="site-footer">
+  <div class="shell">
+
+    <div class="footer__grid">
+
+      <div>
+        <a class="brand" href="#top" aria-label="Delícias da Mah — início">
+          <span class="brand__mark" aria-hidden="true">DM</span>
+          <span class="brand__name">Delícias da Mah</span>
+        </a>
+        <p class="footer__tagline">
+          Confeitaria, doceria e sobremesas artesanais em Jardim São Bernardo, São Paulo.
+          Bolos, salgados, doces e pães feitos em casa, com atendimento personalizado.
+        </p>
+      </div>
+
+      <div>
+        <p class="footer__title">Navegar</p>
+        <ul class="footer__list">
+          <li><a href="#vitrine">Vitrine</a></li>
+          <li><a href="#cardapio">Cardápio</a></li>
+          <li><a href="#encomendas">Encomendas</a></li>
+          <li><a href="#horarios">Horários</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <p class="footer__title">Contato</p>
+        <ul class="footer__list">
+          <li><a href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer">(11) 97015-2696</a></li>
+          <li>
+            <a href="https://www.google.com/maps/search/?api=1&query=Del%C3%ADcias+da+Mah%2C+R.+Marcant%C3%B4nio+Cesti%2C+448+-+Jardim+S%C3%A3o+Bernardo%2C+S%C3%A3o+Paulo+-+SP%2C+04844-320&query_place_id=ChIJrY06MYpPzpQR0XnM9DI99eQ"
+               target="_blank" rel="noopener noreferrer">R. Marcantônio Cesti, 448</a>
+          </li>
+          <li><a href="https://wa.me/5511970152696" target="_blank" rel="noopener noreferrer">Falar no WhatsApp</a></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <div class="footer__bottom">
+      <span>© <span id="ano">2025</span> Delícias da Mah · Jardim São Bernardo, São Paulo — SP</span>
+      <span class="footer__mono">5,0 · 3 avaliações no Google</span>
+    </div>
+
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  var WHATSAPP_NUMBER = '5511970152696';
+  var WA_BASE = 'https://wa.me/' + WHATSAPP_NUMBER;
+
+  /* ==========================================================
+     1. LINKS DINÂMICOS DO CARDÁPIO ("Pedir este")
+     ========================================================== */
+  document.querySelectorAll('[data-wa-item]').forEach(function (link) {
+    var item = link.getAttribute('data-wa-item');
+    var msg = 'Olá, Mah! Vim pelo site e gostaria de pedir: ' + item +
+              '. Pode me dizer a disponibilidade e o valor?';
+    link.href = WA_BASE + '?text=' + encodeURIComponent(msg);
+  });
+
+  /* ==========================================================
+     2. FILTRO DE CATEGORIAS DO CARDÁPIO
+     ========================================================== */
+  var tabs = Array.prototype.slice.call(document.querySelectorAll('.tab'));
+  var items = Array.prototype.slice.call(document.querySelectorAll('.menu-item'));
+
+  function filterMenu(category) {
+    items.forEach(function (item) {
+      var match = category === 'todos' || item.getAttribute('data-cat') === category;
+      item.hidden = !match;
+      if (match) {
+        /* reinicia a animação de entrada */
+        item.style.animation = 'none';
+        /* força reflow para a animação rodar novamente */
+        void item.offsetWidth;
+        item.style.animation = '';
+      }
+    });
+  }
+
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.setAttribute('aria-selected', String(t === tab)); });
+      filterMenu(tab.getAttribute('data-cat'));
+    });
+
+    /* navegação por setas entre as abas */
+    tab.addEventListener('keydown', function (event) {
+      var index = tabs.indexOf(tab);
+      var next = null;
+      if (event.key === 'ArrowRight') next = tabs[(index + 1) % tabs.length];
+      if (event.key === 'ArrowLeft') next = tabs[(index - 1 + tabs.length) % tabs.length];
+      if (next) {
+        event.preventDefault();
+        next.focus();
+        next.click();
+      }
+    });
+  });
+
+  /* ==========================================================
+     3. MONTADOR RÁPIDO DE ENCOMENDA
+     ========================================================== */
+  var state = {
+    tipo: 'Sobremesa pronta entrega',
+    porte: 'Individual',
+    preferencia: 'Bolos caseiros'
+  };
+
+  var optionButtons = Array.prototype.slice.call(document.querySelectorAll('.opt'));
+  var sumTipo = document.getElementById('sum-tipo');
+  var sumPorte = document.getElementById('sum-porte');
+  var sumPref = document.getElementById('sum-pref');
+  var preview = document.getElementById('wa-preview');
+  var waButton = document.getElementById('wa-enviar');
+
+  function buildMessage() {
+    return 'Olá, Mah! Vim pelo site das Delícias da Mah e gostaria de encomendar:\n\n' +
+           '• Pedido: ' + state.tipo + '\n' +
+           '• Porte: ' + state.porte + '\n' +
+           '• Preferência: ' + state.preferencia + '\n\n' +
+           'Pode me passar os valores e a melhor data para retirada?';
+  }
+
+  function render() {
+    sumTipo.textContent = state.tipo;
+    sumPorte.textContent = state.porte;
+    sumPref.textContent = state.preferencia;
+
+    var message = buildMessage();
+    preview.textContent = message;
+    waButton.href = WA_BASE + '?text=' + encodeURIComponent(message);
+  }
+
+  optionButtons.forEach(function (button) {
+    button.addEventListener('click', function () {
+      var group = button.getAttribute('data-group');
+      var value = button.getAttribute('data-value');
+
+      /* atualiza estado */
+      if (group === 'tipo') state.tipo = value;
+      if (group === 'porte') state.porte = value;
+      if (group === 'preferencia') state.preferencia = value;
+
+      /* marca visualmente apenas o botão do grupo correspondente */
+      optionButtons.forEach(function (other) {
+        if (other.getAttribute('data-group') === group) {
+          other.setAttribute('aria-pressed', String(other === button));
+        }
+      });
+
+      render();
+    });
+  });
+
+  /* primeira renderização */
+  render();
+
+  /* ==========================================================
+     4. ANO DO RODAPÉ
+     ========================================================== */
+  var ano = document.getElementById('ano');
+  if (ano) ano.textContent = String(new Date().getFullYear());
+
+})();
+</script>
+
+</body>
+</html>
